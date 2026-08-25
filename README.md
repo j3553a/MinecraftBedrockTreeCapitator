@@ -9,8 +9,10 @@ processing one valid input every second. The accelerated recipes cover raw
 metals, common food, glass, stone, and charcoal.
 
 The pack requires a current Minecraft Bedrock release with Script API 2.9.0.
-Import the repository as a behavior pack; `manifest.json` loads `treecap.js`
-automatically.
+Import `FastMiner.mcpack` into Minecraft by opening the file, then enable the
+Fast Miner behavior pack when creating or editing a world. `manifest.json`
+loads `treecap.js` automatically. The original `MinecraftBedrockTreeCapitator.zip`
+is a source archive and is not the Minecraft import file.
 
 The compass is on by default and shows the eight-point direction you are
 facing. Bedrock requires a namespace for script commands, so use these exact
