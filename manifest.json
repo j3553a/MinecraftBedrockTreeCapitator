@@ -1,18 +1,32 @@
 {
   "format_version": 2,
   "header": {
-    "description": "Efficient TreeCapitator / Vein Miner",
-    "name": "JL Fast TreeCapitator",
-    "uuid": "ed441452-c40d-40f7-99a3-a7fbf44e6f96",
-    "version": [1, 0, 0],
-    "min_engine_version": [1, 18, 0]
+    "description": "Tree miner, vein miner, leaf cleanup, and fast furnaces",
+    "name": "Fast Miner",
+    "uuid": "7df5c58d-6c38-4c90-9f0f-4e9cbbd3a8d1",
+    "version": [2, 0, 0],
+    "min_engine_version": [1, 26, 0]
   },
   "modules": [
     {
-      "description": "Efficient TreeCapitator / Vein Miner",
+      "description": "Fast Miner data",
       "type": "data",
-      "uuid": "fb269205-3631-4196-9e41-f681852c6587",
-      "version": [1, 0, 0]
+      "uuid": "0ea7c532-4bcb-43bf-a9e2-5adf5b3dc4fd",
+      "version": [2, 0, 0]
+    },
+    {
+      "description": "Fast Miner scripts",
+      "type": "script",
+      "language": "javascript",
+      "entry": "treecap.js",
+      "uuid": "c50a6e66-4d2e-4af4-8cb2-0a2c531e8c9e",
+      "version": [2, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.9.0"
     }
   ]
 }
