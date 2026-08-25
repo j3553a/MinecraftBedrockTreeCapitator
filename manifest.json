@@ -3,7 +3,7 @@
   "header": {
     "description": "Tree miner, vein miner, leaf cleanup, and fast furnaces",
     "name": "Fast Miner",
-    "uuid": "f8d1ec46-547d-4410-b41d-0977efd34db2",
+    "uuid": "7c0e2b91-1b7d-4c9f-9d64-8f2a6e13b5c0",
     "version": [2, 0, 0],
     "min_engine_version": [1, 26, 0]
   },
@@ -11,7 +11,7 @@
     {
       "description": "Fast Miner data",
       "type": "data",
-      "uuid": "2afdc6bf-847b-4102-a21d-7c7f9349994d",
+      "uuid": "d3a48f72-6e2c-4b15-a9c7-1f80e5b26439",
       "version": [2, 0, 0]
     },
     {
@@ -19,7 +19,7 @@
       "type": "script",
       "language": "javascript",
       "entry": "treecap.js",
-      "uuid": "a5a5303f-8093-409c-bb4f-2973558194dd",
+      "uuid": "1e95c6a4-83f0-47bd-b2d9-64ca7e10f358",
       "version": [2, 0, 0]
     }
   ],
